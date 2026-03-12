@@ -1,0 +1,90 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+background:linear-gradient(135deg,#6a11cb,#2575fc);
+color:white;
+}
+
+/* Header */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:white;
+}
+
+/* Main Section */
+
+.main{
+display:flex;
+justify-content:space-around;
+align-items:center;
+padding:20px 40px;
+}
+
+.left{
+max-width:400px;
+}
+
+.left h1{
+font-size:36px;
+margin-bottom:10px;
+}
+
+.left p{
+margin-bottom:15px;
+}
+
+button{
+padding:10px 20px;
+border:none;
+background:white;
+color:#333;
+border-radius:5px;
+cursor:pointer;
+}
+
+.right img{
+width:220px;
+}
+
+/* Features */
+
+.features{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:10px;
+}
+
+.card{
+background:white;
+color:black;
+padding:15px;
+border-radius:10px;
+width:150px;
+text-align:center;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:10px;
+}
